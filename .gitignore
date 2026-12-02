@@ -1,0 +1,9 @@
+# Exclude demo/brag video assets
+brag-output/
+
+# Exclude backup archives
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
